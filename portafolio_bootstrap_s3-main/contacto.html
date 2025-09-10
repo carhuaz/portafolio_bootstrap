@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto · Portafolio</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Tu CSS -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <!-- NAVBAR (Offcanvas + activo en Contacto) -->
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <!-- Marca -->
+        <a class="navbar-brand fw-bold" href="index.html">Mi Portafolio</a>
+    
+        <!-- Botón hamburguesa -->
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
+          aria-controls="offcanvasDarkNavbar" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <!-- Offcanvas -->
+        <div class="offcanvas offcanvas-end text-bg-dark"
+          tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+    
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title mb-0" id="offcanvasDarkNavbarLabel">Menú</h5>
+            <button type="button" class="btn-close btn-close-white"
+              data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+          </div>
+    
+          <div class="offcanvas-body">
+            <!-- Enlaces -->
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">
+                  <i class="bi bi-house me-1"></i>Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobremi.html">
+                  <i class="bi bi-person me-1"></i>Sobre mí</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="experienciaprofesional.html">
+                  <i class="bi bi-briefcase me-1"></i>Experiencia Académica y Proyectos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="proyectos.html">
+                  <i class="bi bi-grid-3x3-gap me-1"></i>Más Proyectos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="habilidades.html">
+                  <i class="bi bi-lightning-charge me-1"></i>Habilidades</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">
+                  <i class="bi bi-envelope me-1"></i>Contacto</a>
+              </li>
+            </ul>
+            </div>
+        </div>
+      </div>
+    </nav>
+    <!-- BREADCRUMB -->
+    <nav class="bg-light border-bottom" aria-label="breadcrumb">
+      <ol class="breadcrumb container my-2">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+      </ol>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="container py-5" style="max-width: 720px">
+      <h1 class="mb-4">Contacto</h1>
+
+      <!-- Datos directos -->
+      <div class="alert alert-light border mb-4">
+        <ul class="list-unstyled mb-0">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:guilledu.pg@strategymge.com"
+              >guilledu.pg@strategymge.com</a
+            >
+          </li>
+          <li>
+            <strong>LinkedIn:</strong>
+            <a
+              href="www.linkedin.com/in/juan-carhuaz/"
+              target="_blank"
+              rel="noopener"
+              >/in/juan-carhuaz</a
+            >
+          </li>
+          <li>
+            <strong>Portafolio:</strong>
+            <a
+              href="https://github.com/carhuaz/dswebPortafolio.git/"
+              target="_blank"
+              rel="noopener"
+              >portafoliocarhuaz</a
+            >
+          </li>
+          <li>
+            <strong>Celular:</strong>
+            <a href="tel:+51964733868">(+51) 931 436 146</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Formulario -->
+      <form class="needs-validation" novalidate id="form-contacto">
+        <div class="mb-3">
+          <label class="form-label" for="nombre">Nombre</label>
+          <input
+            class="form-control"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre y apellido"
+            required
+            autocomplete="name"
+          />
+          <div class="invalid-feedback">Por favor, escribe tu nombre.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label" for="correo">Correo</label>
+          <input
+            type="email"
+            class="form-control"
+            id="correo"
+            name="correo"
+            placeholder="tucorreo@dominio.com"
+            required
+            autocomplete="email"
+          />
+          <div class="invalid-feedback">Ingresa un correo válido.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label" for="asunto">Asunto (opcional)</label>
+          <input
+            class="form-control"
+            id="asunto"
+            name="asunto"
+            placeholder="Consulta, propuesta, etc."
+          />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label" for="mensaje">Mensaje</label>
+          <textarea
+            class="form-control"
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            placeholder="Cuéntame en 2–3 líneas"
+            required
+          ></textarea>
+          <div class="invalid-feedback">Escribe un mensaje.</div>
+        </div>
+
+        <div class="form-check mb-3">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            value="1"
+            id="acepto"
+            required
+          />
+          <label class="form-check-label" for="acepto">
+            Acepto que me contactes al correo indicado.
+          </label>
+          <div class="invalid-feedback">Debes aceptar para enviar.</div>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-success" type="submit">
+            <i class="bi bi-send me-1"></i>Enviar
+          </button>
+          <button class="btn btn-outline-secondary" type="reset">
+            <i class="bi bi-eraser me-1"></i>Limpiar
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <!-- TOAST de éxito -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+      <div
+        id="toastExito"
+        class="toast align-items-center text-bg-success border-0"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <div class="d-flex">
+          <div class="toast-body">
+            ¡Gracias! Tu mensaje fue enviado correctamente.
+          </div>
+          <button
+            type="button"
+            class="btn-close btn-close-white me-2 m-auto"
+            data-bs-dismiss="toast"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="text-center text-white py-3 bg-dark">
+      <div class="container">
+        <p class="mb-0">© 2025 juan-carhuaz. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- JS Bootstrap + tu JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
